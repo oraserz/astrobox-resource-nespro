@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "nespro",
+    "restype": "canopus",
+    "name": "nespro",
+    "description": "一个运行于小米手环上的nes游戏模拟器.\n因为目前功能很简陋,功能极少,加之其完全由AI编写,也不敢收费.实机虽然有58fps左右,但是由于10pro是单点触控导致体验一坨稀烂.nes rom请使用nespro同步器插件投递.已在github开源.\n后面是废话.\n以 Canopus 模块运行.QuickNES 核心,256×240 居中画,屏幕手柄支持方向键,A/B,select/start 和按住换向.右滑进入工具页,可继续游戏,快速存取档,管理 5 个槽位存档,设置或退出.仅适配10p043版本 其他设备不要进行安装尝试,否则可能损坏设备\n免责声明 使用本软件期间,出现任何设备异常，开发者(oraserz/0nd9ama)不承担任何维修,赔偿的责任(但这并不意味着此模块容易爆炸)",
+    "preview": [
+      "media/screenShot_1795361746.png",
+      "media/chaos-shot-0001ef8a-00000000.bmp",
+      "media/1.png"
+    ],
+    "icon": "media/icon-512.png",
+    "cover": "media/preview.png",
+    "author": [
+      {
+        "name": "oraserz",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "开源链接",
+      "url": "https://github.com/oraserz/nespro",
+      "icon": "github-logo"
+    },
+    {
+      "title": "nes下载网站",
+      "url": "https://cn.bing.com/",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.8.1",
+      "file_name": "downloads/nespro-0.8.1.canopus",
+      "versionCode": 142,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {}
+}
