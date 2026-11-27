@@ -10,7 +10,7 @@
       "media/1.png"
     ],
     "icon": "media/icon-512.png",
-    "cover": "media/preview.png",
+    "cover": "media/Page 1 (1).jpg",
     "author": [
       {
         "name": "oraserz",
@@ -43,5 +43,14 @@
       }
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "nespro同步器"
+        }
+      ]
+    }
+  }
 }
