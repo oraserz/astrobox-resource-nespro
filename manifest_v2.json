@@ -3,7 +3,7 @@
     "id": "nespro",
     "restype": "canopus",
     "name": "nespro",
-    "description": "一个运行于小米手环上的nes游戏模拟器.\n因为目前功能很简陋,功能极少,加之其完全由AI编写,也不敢收费.虽然竖屏有58fps左右,横屏30fps左右,但是由于10pro是单点触控导致体验一坨稀烂.nes rom请使用nespro同步器插件投递.已在github开源.\n后面是废话.\n以 Canopus 模块运行.QuickNES 核心,横竖屏双模式,屏幕手柄支持方向键,A/B,select/start 和按住换向.右滑进入工具页,可继续游戏,快速存取档,管理 5 个槽位存档,设置或退出.仅适配10p043版本 其他设备不要进行安装尝试,否则可能损坏设备\n免责声明 使用本软件期间,出现任何设备异常，开发者(oraserz/0nd9ama)不承担任何维修,赔偿的责任(但这并不意味着此模块容易爆炸)",
+    "description": "一个运行于小米手环上的nes游戏模拟器.\n因为目前功能很简陋,功能极少,加之其完全由AI编写,也不敢收费.由于10pro是单点触控导致体验一坨稀烂.nes rom请使用nespro同步器插件投递.已在github开源.\n后面是废话.\n以 Canopus 模块运行.QuickNES 核心,横竖屏双模式,屏幕手柄支持方向键,A/B,select/start 和按住换向.右滑进入工具页,可继续游戏,快速存取档,管理 5 个槽位存档,设置或退出.仅适配10p043版本 其他设备不要进行安装尝试,否则可能损坏设备\n免责声明 使用本软件期间,出现任何设备异常，开发者(oraserz/0nd9ama)不承担任何维修,赔偿的责任(但这并不意味着此模块容易爆炸)",
     "preview": [
       "media/IMG_20261129_145621.png",
       "media/1.png",
@@ -11,7 +11,7 @@
       "media/chaos-shot-0001ef8a-00000000.bmp"
     ],
     "icon": "media/icon-512.png",
-    "cover": "media/Page 1 (1).jpg",
+    "cover": "media/nespro · Cover 1200×800.png",
     "author": [
       {
         "name": "oraserz",
@@ -26,17 +26,21 @@
       "icon": "github-logo"
     },
     {
-      "title": "nes下载网站",
-      "url": "https://cn.bing.com/",
+      "title": "nes下载(询问AI)",
+      "url": "https://chat.deepseek.com",
       "icon": "link"
     }
   ],
   "downloads": {
     "xmb10p": {
-      "version": "0.9.12",
-      "file_name": "downloads/nespro-0.9.12.canopus",
-      "versionCode": 155,
+      "version": "0.9.50",
+      "file_name": "downloads/nespro-0.9.50.canopus",
+      "versionCode": 194,
       "updatelogs": [
+        {
+          "version": "0.9.50",
+          "content": "- 极大提升横屏流畅度,现可满帧\n- 提高了了兼容性(提升程度≈滚木)\n- 提高了内存占用\n- 添加大量bug\n- 更新了版本号"
+        },
         {
           "version": "0.9.12",
           "content": "-增加卡顿的横屏模式和一些傻逼功能\n-支持隐藏GUI\n-支持在游戏库页删除游戏"
@@ -51,6 +55,11 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "0.9.50",
+      "strategy": "prompt",
+      "reason": "横屏流畅度大幅提升,现在确确实实的几近满帧"
+    },
     "bundledResources": {
       "recommended": [
         {
